@@ -101,3 +101,7 @@ See `DEPLOYMENT.md` for the full step-by-step server deployment guide, including
 ## Production note
 
 This remains an operational prototype. Formal government/public-authority deployment should include security, privacy/legal, incident-response, backup/restore, load, abuse-prevention and agency-integration reviews.
+
+---
+
+Built by [Sandesh Gadal](https://www.sandeshgadal.com.np), backend and IoT developer in Chitwan, Nepal.
